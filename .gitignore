@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+backend/.env
+
+frontend/node_modules/
+frontend/dist/
+
+# Avoid duplicate data directory created by running from backend/
+backend/data/
